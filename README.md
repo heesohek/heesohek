@@ -1,17 +1,11 @@
+<!-- Header -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,50:D8B4FE,100:FFFFFF&height=180§ion=header&text=heesohek's%20github&fontSize=38&fontColor=FFFFFF&fontAlignY=38" width="100%" />
+  
+  <p><b>데이터 기반으로 의사결정을 하는 AI 엔지니어, 김소희입니다.</b><br/>
+  LLM · RAG · VLM · NLP 파이프라인을 설계하고, 실험으로 검증합니다.</p>
 
-<h1>Kim Sohee</h1>
-<p><sub>@heesohek · AI Engineer & Data Science</sub></p>
-
-<br/>
-
-<p><b>데이터 기반으로 의사결정을 하는 AI 엔지니어, 김소희입니다.</b><br/>
-LLM · RAG · VLM · NLP 파이프라인을 설계하고, 실험으로 검증합니다.</p>
-
-<br/>
-
-<a href="mailto:ksh680bb@naver.com"><img src="https://img.shields.io/badge/Email-ksh680bb%40naver.com-1E293B?style=flat-square&logo=gmail&logoColor=white"/></a>
-
+  <a href="mailto:ksh680bb@naver.com"><img src="https://img.shields.io/badge/Email-ksh680bb%40naver.com-C084FC?style=flat-square&logo=gmail&logoColor=white"/></a>
 </div>
 
 <br/>
@@ -76,18 +70,18 @@ LLM · RAG · VLM · NLP 파이프라인을 설계하고, 실험으로 검증합
 `Data Analysis` `Machine Learning` `Deep Learning` `NLP` `VLM` `LLM` `Fine-tuning` `Prompt Engineering` `RAG`
 
 **Tools & Frameworks**  
-![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-1E293B?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![HuggingFace](https://img.shields.io/badge/Hugging_Face-1E293B?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=flat-square&logo=streamlit&logoColor=FF4B4B)
-![Tableau](https://img.shields.io/badge/Tableau-1E293B?style=flat-square&logo=tableau&logoColor=E97627)
+![Python](https://img.shields.io/badge/Python-F472B6?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-C084FC?style=flat-square&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Hugging_Face-F472B6?style=flat-square&logo=huggingface&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-C084FC?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-F472B6?style=flat-square&logo=flask&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-C084FC?style=flat-square&logo=postgresql&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-F472B6?style=flat-square&logo=streamlit&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-C084FC?style=flat-square&logo=tableau&logoColor=white)
 
 **Infra & Dev Tools**  
-![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-334155?style=flat-square&logo=anthropic&logoColor=D97757)
+![AWS](https://img.shields.io/badge/AWS-A78BFA?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-F9A8D4?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-A78BFA?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-F9A8D4?style=flat-square&logo=github&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-A78BFA?style=flat-square&logo=anthropic&logoColor=white)
