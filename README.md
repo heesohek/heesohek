@@ -53,11 +53,11 @@
 
 ### Featured Projects
 
-| Project | Period / Role | Tech Stack | Key Highlights |
-| :--- | :--- | :--- | :--- |
-| **Storytailor** `Private / Team`<br/>인터랙티브 창의 동화 제작 서비스 | `25.12 - 26.02`<br/>팀장 · AI 엔지니어 (기여도 60%) | `Python` `PyTorch` `LLM` `VLM` `STT/TTS` `Multi-Agent` | • `display_name` 메타데이터 구조화로 객체 식별률 **10% → 90%** (9배 개선)<br/>• 2026 서울국제유아교육전 부스 운영 (**초기 유저 300명**)<br/>• IoT&AI Open Platform Challenge **대상** |
-| **해양긴급신고 AI** `Private / Team`<br/>실시간 핵심정보 추출 및 요약 AI | `26.07 - 26.08`<br/>팀장 · AI 엔지니어 (기여도 65%) | `Python` `PyTorch` `HuggingFace` `KLUE-RoBERTa` `NLP` | • 20만 건 증강·DAPT 기반 **NER F1 0.662** (GLiNER 대비 2.7배↑)<br/>• 4턴 문맥 인명 추출 **Joint Acc 98.84%**, GPU **12.1ms**<br/>• 제7회 한국인공지능학술대회 **우수논문상** |
-| **[Trip to Travel AI](https://github.com/TriptoTravel/TriptoTravel_AI)** `Public`<br/>여행 사진 기반 여행기 자동 생성 서비스 | `25.03 - 25.05`<br/>AI 엔지니어 (기여도 70%) | `Python` `PyTorch` `CLIP` `BLIP` `Fine-tuning` | • pHash·DBSCAN·Laplacian·CLIP(Softmax 정확도 **94.05%**)<br/>• 듀얼 BLIP 파인튜닝 **BLEU 0.4004** (기존 대비 약 7배↑), 파이프라인 **60초 이내**<br/>• 제19회 창의설계경진대회 **최우수상** |
+| Project | Period / Role | Tech Stack |
+| :--- | :--- | :--- |
+| **Storytailor** `Private / Team`<br/>인터랙티브 창의 동화 제작 서비스 | `25.12 - 26.02`<br/>팀장 · AI 엔지니어 (기여도 60%) | `Python` `PyTorch` `LLM` `VLM` `STT/TTS` `Multi-Agent` |
+| **해양긴급신고 AI** `Private / Team`<br/>실시간 핵심정보 추출 및 요약 AI | `26.07 - 26.08`<br/>팀장 · AI 엔지니어 (기여도 65%) | `Python` `PyTorch` `HuggingFace` `KLUE-RoBERTa` `NLP` |
+| **[Trip to Travel AI](https://github.com/TriptoTravel/TriptoTravel_AI)** `Public`<br/>여행 사진 기반 여행기 자동 생성 서비스 | `25.03 - 25.05`<br/>AI 엔지니어 (기여도 70%) | `Python` `PyTorch` `CLIP` `BLIP` `Fine-tuning` |
 
 <br/>
 
