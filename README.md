@@ -71,9 +71,3 @@
 * **소프트웨어융합대학 학술제** 최우수상 (`24.12`)
 
 <br/>
-
-### GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=heesohek&show_icons=true&theme=tokyonight&hide_border=true" height="155" />
-  <img src="https://github-readme-stats.vercel.app/api?username=heesohek&show_icons=true&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" height="155" />
-</div>
