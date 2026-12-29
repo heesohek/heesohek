@@ -1,9 +1,8 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,50:0F766E,100:2563EB&height=170§ion=header&text=Kim%20Sohee%20(%40heesohek)&fontSize=30&fontColor=ffffff&animation=twinkling" width="100%" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Pretendard&weight=600&size=18&pause=1400&color=2563EB¢er=true&vCenter=true&width=640&lines=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EA%B8%B0%EB%B0%98%EC%9C%BC%EB%A1%9C+%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95%EC%9D%84+%ED%95%98%EB%8A%94+AI+%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4;LLM+%2F+RAG+%2F+VLM+%2F+NLP+Pipeline+Builder;Sejong+Univ.+Data+Science+(2027.02)" alt="Typing SVG" />
-  <br/>
+  <h1>Hi there, I'm Kim Sohee (@heesohek) 👋</h1>
+  <p><b>데이터 기반으로 의사결정을 하는 AI 엔지니어, 김소희입니다.</b></p>
+  <p>LLM · RAG · VLM · NLP Pipeline Builder</p>
   <a href="mailto:ksh680bb@naver.com"><img src="https://img.shields.io/badge/Email-ksh680bb%40naver.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 </div>
 
@@ -15,7 +14,7 @@
 * **Experience**
   * **국책연구기관 AI 연구실** 인턴 (`26.07 - 26.08`)
   * **IT 기업 시스템개발팀** 인턴 (`25.09 - 25.12`)
-* **Certifications:** 정보처리기사 (2026) · 토익스피킹 IM1 · 자동차운전면허 2종보통 (2026)
+* **Certifications:** 정보처리기사 (2026)
 
 <br/>
 
@@ -55,9 +54,9 @@
 
 | Project | Period / Role | Tech Stack |
 | :--- | :--- | :--- |
-| **Storytailor** `Private / Team`<br/>인터랙티브 창의 동화 제작 서비스 | `25.12 - 26.02`<br/>팀장 · AI 엔지니어 (기여도 60%) | `Python` `PyTorch` `LLM` `VLM` `STT/TTS` `Multi-Agent` |
-| **해양긴급신고 AI** `Private / Team`<br/>실시간 핵심정보 추출 및 요약 AI | `26.07 - 26.08`<br/>팀장 · AI 엔지니어 (기여도 65%) | `Python` `PyTorch` `HuggingFace` `KLUE-RoBERTa` `NLP` |
-| **[Trip to Travel AI](https://github.com/TriptoTravel/TriptoTravel_AI)** `Public`<br/>여행 사진 기반 여행기 자동 생성 서비스 | `25.03 - 25.05`<br/>AI 엔지니어 (기여도 70%) | `Python` `PyTorch` `CLIP` `BLIP` `Fine-tuning` |
+| **Storytailor** `Private / Team`<br/>인터랙티브 창의 동화 제작 서비스 | `25.12 - 26.02`<br/>팀장 · AI 엔지니어 | `Python` `PyTorch` `LLM` `VLM` `STT/TTS` `Multi-Agent` |
+| **해양긴급신고 AI** `Private / Team`<br/>실시간 핵심정보 추출 및 요약 AI | `26.07 - 26.08`<br/>팀장 · AI 엔지니어 | `Python` `PyTorch` `HuggingFace` `KLUE-RoBERTa` `NLP` |
+| **[Trip to Travel AI](https://github.com/TriptoTravel/TriptoTravel_AI)** `Public`<br/>여행 사진 기반 여행기 자동 생성 서비스 | `25.03 - 25.05`<br/>AI 엔지니어 | `Python` `PyTorch` `CLIP` `BLIP` `Fine-tuning` |
 
 <br/>
 
