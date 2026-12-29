@@ -32,7 +32,7 @@
 | :--- | :--- | :--- |
 | **Storytailor** `Private` | 아이들을 위한 인터랙티브 창의 동화 제작 서비스 | `Python` `PyTorch` `LLM` `VLM` `STT/TTS` |
 | **해양긴급신고 AI** `Private` | 실시간 핵심정보 추출 및 요약 AI | `Python` `PyTorch` `HuggingFace` `NLP` |
-| **[Chee-Up](https://github.com/2025-SUMMER-TEAM-KMJ/Backend)** `Team` | 개인 맞춤형 취업 보조 서비스 (RAG 공고 추천 · 자소서 생성 및 역량 분석) | `FastAPI` `MongoDB` `LLM` `RAG` `Prompt Engineering` |
+| **[Cheer-Up](https://github.com/2025-SUMMER-TEAM-KMJ/Backend)** `Team` | 개인 맞춤형 취업 보조 서비스 (RAG 공고 추천 · 자소서 생성 및 역량 분석) | `FastAPI` `MongoDB` `LLM` `RAG` `Prompt Engineering` |
 | **[Trip to Travel AI](https://github.com/TriptoTravel/TriptoTravel_AI)** `Public` | 여행 사진 기반 여행기 자동 생성 서비스 | `Python` `PyTorch` `CLIP` `BLIP` |
 
 <br/>
